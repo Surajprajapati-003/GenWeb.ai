@@ -3,6 +3,7 @@
 GenWeb.AI is an AI-driven platform that generates complete, responsive, production-ready websites from a simple text prompt.  
 Just describe the website you want — and GenWeb.AI builds it, customizes it, and deploys it automatically.
 
+🌐 **Live Demo:** https://two-websitebuilder-1.onrender.com 
 ---
 
 ## 🚀 Features
@@ -56,10 +57,7 @@ Just describe the website you want — and GenWeb.AI builds it, customizes it, a
 
 ---
 
-
 ## 📁 Project Structure
-
-🌐 **Live Demo:** https://two-websitebuilder-1.onrender.com 
 
 GenWeb.AI/
 │
